@@ -1,6 +1,8 @@
 # Modèle LaTeX: PFE Master MSID 2026
+
 **Faculté des Sciences de Rabat (FSR) - Université Mohammed V**
-**Filière : Master Science et Ingénierie de Données (MSID)**
+
+**Master Science et Ingénierie de Données (MSID)**
 
 Ce dossier contient le modèle LaTeX (Template) de référence pour la rédaction du rapport de Projet de Fin d'Études (PFE), édition 2026. 
 Il a été préconfiguré pour répondre aux exigences académiques de la filière et inclut toutes les directives méthodologiques nécessaires (Étude de cas, SLR, Étude comparative, Modèle théorique, etc.).
