@@ -1,4 +1,4 @@
-# Modèle LaTeX Officiel — PFE Master MSID 2026
+# Modèle LaTeX: PFE Master MSID 2026
 **Faculté des Sciences de Rabat (FSR) - Université Mohammed V**
 **Filière : Master Science et Ingénierie de Données (MSID)**
 
