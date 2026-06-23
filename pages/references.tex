@@ -1,0 +1,25 @@
+La section des références bibliographiques doit lister avec précision l'ensemble des sources que vous avez citées tout au long de votre mémoire (via la commande \texttt{\textbackslash cite\{\}}). L'intitulé de la section doit obligatoirement être « Références » (évitez les termes Bibliographie ou Webographie).
+
+Vous devez adopter un style de citation standard (IEEE est fortement recommandé en informatique, ou APA), et le conserver de manière cohérente dans tout le document. Privilégiez des publications récentes (les 5 dernières années) provenant de bases de données scientifiques indexées comme Scopus, Web of Science, ou IEEE Xplore.
+
+Bien que ce modèle affiche des références manuelles à titre d'exemple, il est vivement conseillé d'utiliser un gestionnaire de bibliographie (comme Zotero ou Mendeley) et d'importer vos références via BibTeX. Pour ce faire, commentez l'environnement \texttt{thebibliography} dans le fichier source, et décommentez les lignes faisant appel à \texttt{biblio.bib}.
+
+%%% OPTION 1 (RECOMMANDÉE) : Utiliser BibTeX avec le fichier biblio.bib
+%%% Décommentez les 2 lignes ci-dessous et commentez le bloc thebibliography :
+% \bibliographystyle{ieeetr}
+% \bibliography{pages/biblio}
+
+%%% OPTION 2 : Références manuelles (si BibTeX n'est pas utilisé)
+\begin{thebibliography}{99}
+    \addcontentsline{toc}{chapter}{Références}
+
+\bibitem{ref1}
+    A. Auteur, ``Titre de l'article premier montrant l'importance de l'IA,'' \textit{Nom du Journal d'Intelligence Artificielle}, vol.~1, no.~1, pp.~1--10, 2024.
+
+\bibitem{ref2}
+    B. Smith et C. Auteur, ``Revue critique des méthodes de Deep Learning,'' dans \textit{Proceedings de la Conférence Internationale sur les Données}, pp.~100--110, 2023.
+
+\bibitem{ref3}
+    M. Dupont, \textit{Livre de référence sur l'Internet des Objets}. Paris : Éditions Scientifiques, 2025.
+
+\end{thebibliography}

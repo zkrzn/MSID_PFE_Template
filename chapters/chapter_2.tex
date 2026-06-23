@@ -1,0 +1,96 @@
+\chapter{État de l'Art et Travaux Antérieurs}
+
+Ce deuxième chapitre synthétise la littérature existante de manière exhaustive et rigoureuse. L'objectif est de recenser les connaissances actuelles sur votre thématique, en suivant une méthodologie transparente et reproductible comme la Revue Systématique de la Littérature (SLR), combinée éventuellement à une Analyse Bibliométrique. Il s'agit d'identifier les lacunes scientifiques et de justifier les choix de votre projet.
+
+\section*{Introduction}
+\phantomsection
+\addcontentsline{toc}{section}{Introduction}
+
+Commencez par présenter l'objectif de ce chapitre. Identifiez les lacunes ou controverses dans la littérature qui nécessitent d'être explorées. Indiquez la méthodologie de revue choisie (SLR, bibliométrique ou narrative) et donnez un aperçu de l'organisation du chapitre.
+
+\section{Méthodologie de recherche bibliographique}
+
+Cette section est cruciale pour la transparence et la reproductibilité de votre travail scientifique. Vous devez y décrire votre protocole de recherche de manière détaillée.
+
+\subsection{Formulation de la question de recherche}
+
+Formulez votre question en utilisant des modèles structurés comme PICO (Population, Intervention, Comparison, Outcome) ou SPICE (Setting, Perspective, Intervention, Comparison, Evaluation). 
+Par exemple : \textit{Quels facteurs influencent la mise en œuvre réussie de l'intelligence artificielle dans les diagnostics médicaux ?}
+
+\subsection{Élaboration d'un protocole}
+
+Détaillez ici les éléments clés de votre recherche :
+\begin{itemize}
+    \item \textbf{Bases de données ciblées :} Scopus, Web of Science, IEEE Xplore, PubMed, etc.
+    \item \textbf{Chaîne de recherche :} Définissez des combinaisons précises de mots-clés et d'opérateurs booléens (AND, OR, NOT).
+    \item \textbf{Critères d'inclusion/exclusion :} Établissez des critères objectifs pour sélectionner les articles (par exemple : articles publiés entre 2020 et 2025, rédigés en anglais, portant spécifiquement sur le Deep Learning).
+\end{itemize}
+
+\subsection{Collecte et filtrage (Diagramme PRISMA)}
+
+Le processus de sélection des publications (études) doit être documenté visuellement à l'aide d'un diagramme PRISMA \ref{fig:prisma}. Ce processus comprend quatre grandes étapes : l'identification des articles, la suppression des doublons, la sélection des publications pertinentes sur la base du résumé, et l'inclusion finale après lecture du texte intégral.
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{./images/prisma.png}
+    \caption{Diagramme PRISMA illustrant le processus de sélection des publications.}    
+    \label{fig:prisma}
+\end{figure}
+
+\section{Extraction, synthèse et analyse bibliométrique}
+
+L'analyse bibliométrique permet de cartographier quantitativement la production scientifique de votre domaine. L'extraction des données clés (auteurs, méthodologies, résultats, limitations) prépare le terrain pour la synthèse.
+
+\subsection{Tendances temporelles et description générale}
+
+Fournissez une vue d'ensemble des publications incluses : nombre total, répartition géographique, et années de publication. Un graphique montrant les tendances temporelles de publication est particulièrement utile ici.
+
+\subsection{Cartographie des acteurs majeurs}
+
+Identifiez les auteurs les plus influents (h-index), les institutions, les pays leaders, ainsi que les revues et conférences les plus citées.
+
+\subsection{Analyse des mots-clés et diagrammes}
+
+Étudiez la co-occurrence des mots-clés pour identifier les thématiques dominantes à l'aide d'outils comme VOSviewer. Pour illustrer des causes ou des facteurs complexes influençant un phénomène, vous pouvez également intégrer un \textbf{Diagramme Ishikawa} (diagramme de causes à effets).
+
+\section{Revue critique des modèles et approches existants}
+
+Cette section constitue le cœur de votre état de l'art. Elle compare les études retenues et interprète leurs apports.
+
+\subsection{Fondements théoriques et concepts clés}
+
+Présentez les théories fondamentales de votre domaine de recherche ainsi que les modèles conceptuels dominants. Reliez ces concepts à la problématique initiale.
+
+\subsection{Analyse des travaux antérieurs}
+
+Analysez les travaux existants en les organisant par thèmes, par approches ou de manière chronologique. Pour chaque travail majeur, présentez l'objectif, la méthode employée, les résultats obtenus et les limites constatées.
+
+\subsection{Tableau de synthèse comparatif}
+
+Résumez les résultats comparatifs dans un tableau clair. La légende se place \textbf{en haut} du tableau.
+
+\begin{table}[H]
+    \caption{Synthèse comparative des travaux existants étudiés dans la littérature.}
+    \label{tab:synthese_litterature}
+    \centering
+    \begin{tabular}{lcp{4cm}p{3.5cm}}
+        \hline
+        \textbf{Auteur/Année} & \textbf{Méthode} & \textbf{Résultats} & \textbf{Limites} \\
+        \hline
+        Smith et al. (2023) \cite{ref2} & Deep Learning & Précision de 95\%, traitement temps réel. & Coût computationnel très élevé. \\
+        \hline
+        Dupont (2024) \cite{ref3} & Random Forest & Robuste au bruit, bonne interprétabilité. & Moins performant sur les images complexes. \\
+        \hline
+        Martin \& Lee (2025) \cite{ref1} & Transformer & Performance état de l'art sur le NLP. & Nécessite d'énormes volumes de données. \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Limites des travaux antérieurs et lacunes identifiées}
+
+Positionnez vos conclusions par rapport aux travaux existants. Identifiez clairement les lacunes, controverses, ou limitations méthodologiques des recherches précédentes. Soulignez les aspects techniques ou conceptuels non résolus et justifiez la pertinence de votre propre étude en montrant comment elle comble ces lacunes.
+
+\section*{Conclusion}
+\addcontentsline{toc}{section}{Conclusion}
+
+Récapitulez les découvertes majeures et les limites identifiées dans la littérature. Soulignez la pertinence de votre étude pour le domaine scientifique, et faites une transition vers le Chapitre 3, où vous procéderez à une comparaison détaillée des solutions technologiques applicables pour résoudre ces lacunes.
